@@ -1,0 +1,4 @@
+export DB_HOST='proj-3dclt-rds-db.cs5ayiqio5aa.us-east-1.rds.amazonaws.com'
+export DB_NAME='postgres'
+export DB_USER='postgres'
+export DB_PASSWORD='EloCps123'
