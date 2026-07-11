@@ -1,4 +1,4 @@
-# Deploy de Aplicação Monolitica na AWS com  ECS + RDS
+# Deploy de Aplicação Monolitica na AWS com  EC2 + RDS
 
 ------
 
